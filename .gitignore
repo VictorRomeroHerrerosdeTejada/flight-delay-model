@@ -1,0 +1,8 @@
+# Data is downloaded automatically by src/data.py
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
